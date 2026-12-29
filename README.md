@@ -48,7 +48,7 @@ Mon "label" qui regroupe mes projets autour de mes jeux et de mes serveurs Minec
 
 <div align="center">
 
-![Stats](https://github-stats-extended.vercel.app/api?username=Satanas1275&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Satanas1275&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-stats-extended.vercel.app/api?username=Satanas1275&show_icons=true&include_all_commits=true&theme=radical)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=Satanas1275&layout=compact&langs_count=8&theme=radical)
 
 </div>
