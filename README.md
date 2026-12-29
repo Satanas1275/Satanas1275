@@ -17,7 +17,7 @@
 
 ## 🧑‍💻 À propos
 
-- 🛠️ Admin sys au boulot, développeur et bidouilleur le reste du temps
+- 🛠️ Admin sys, développeur et bidouilleur
 - 🦀 Fan de **Rust** : jeux (Bevy), serveurs, outils desktop
 - 📱 J'aime pousser le matériel dans ses retranchements : Linux natif sur Android, mods, calculatrices Casio…
 - 🏠 Self-hosting sur Raspberry Pi
@@ -36,13 +36,13 @@
 
 ### 🪨 Rocknite Studio
 
-Mon "label" qui regroupe mes projets autour de mes jeux et de mes serveurs Minecraft. Mon jeu **Ironfall** (en Rust) est en développement, pas encore public.
+Mon "label" qui regroupe mes projets autour de mes jeux et de mes serveurs Minecraft. Mes jeu **AwArena** et **GRAVITAL** (en Rust) sont en développement, pas encore public.
 
 ## 🌐 Me retrouver
 
 [![Discord](https://img.shields.io/badge/Discord-ROCKNITE--STUDIO-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.rocknite-studio.com)
 
-> 💬 Les news de **Ironfall**, **Ferrum** et de mes serveurs Minecraft sont sur le Discord !
+> 💬 Les news de **GRAVITAL**, **AwArena**, **Ferrum** et de mes serveurs Minecraft sont sur le Discord !
 
 ---
 
